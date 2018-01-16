@@ -4,7 +4,7 @@ Either clone the repository to a local directory
 
 `$ git clone ...`
 
-or download a zip of the source from ... and extract that to a local directory.
+or download a zip of the source from https://github.com/OpenSmallworld/munit and extract that to a local directory.
 ### Loading the Source
 ```
 smallworld_product.add_product("\path\to\munit")
