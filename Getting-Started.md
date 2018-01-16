@@ -94,3 +94,6 @@ MagikSF>
 
 Magik> 
 ```
+
+### Test Runner dialog
+`test_runner_dialog.open()`
