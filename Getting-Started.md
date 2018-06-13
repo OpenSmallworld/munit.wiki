@@ -7,6 +7,7 @@ Either clone the repository to a local directory
 or download a zip of the source from https://github.com/OpenSmallworld/munit and extract that to a local directory.
 ### Loading the Source
 ```
+smallworld_product.add_product("\path\to\sw_dev_tools")
 smallworld_product.add_product("\path\to\munit")
 sw_module_manager.load_module(:munit_magik_gui)
 ```
